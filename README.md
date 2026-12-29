@@ -8,6 +8,12 @@ An interactive data analytics and visualisation dashboard designed to explore CO
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
+## Live Demo
+
+[![Open Dashboard](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://covid19-healthcare-dashboard.streamlit.app)
+
+Explore the interactive COVID-19 Healthcare Analytics Dashboard online.
+
 ## Project Overview
 
 This academic project transforms COVID-19 data into meaningful insights through data preprocessing, exploratory data analysis, statistical analysis, and interactive visualisation.
